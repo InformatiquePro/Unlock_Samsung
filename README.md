@@ -50,7 +50,8 @@ Made by InformatiquePro with AI
 ```
 After run follow the ```next steps```
 Don't forget before the reboot to run  
-```resetprop ro.boot.other.locked 0
+```
+resetprop ro.boot.other.locked 0
 resetprop ro.oem_unlock_supported 1
 ```
 And enable OEM Unlock in settings (the option will appear after the resetprop)
