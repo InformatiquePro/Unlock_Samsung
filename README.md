@@ -5,7 +5,7 @@
 First of all, this method has never been tested on an actual phone; use it at your own risk.  
 
 ## How To
-You need a samsung with a Qualcomm SoC, in One UI 8,8.5 with a security patch dated August 2026 or earlier (Following this theory, it should work on UI 9 with a September/October security patch; however, upon analysis, traces of a "fix for the fix" are present in the UI 9 firmware.)  
+You need a samsung with a Qualcomm SoC, in One UI 8,8.5 with a security patch dated August 2026 or earlier (the September One UI 9 ROM is already patched; **DO NOT, UNDER ANY CIRCUMSTANCES, TEST ON IT.**)  
 (Only work on B model for now)
 
 First, you need a temp root, with DirtyFrag/GhostLock/...  
