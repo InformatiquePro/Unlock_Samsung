@@ -11,7 +11,7 @@ You need a samsung with a Qualcomm SoC, in One UI 8,8.5 with a security patch da
 First, you need a temp root, with DirtyFrag/GhostLock/...  
 You need to download the One UI 7 firmware for YOUR phone, extract BL_XXXX, extract abl.elf.lz4 and you have abl.elf  
 Then, backup the toolsfv partition with `dd if=/dev/block/by-name/toolsfv of=/sdcard/toolsfv_backup.img bs=4096` in your phone, after pull in your computer with `adb pull /sdcard/toolsfv_backup.img .`  
-In the phone app, call '*#1234#' and note the value for line `AP:`  
+In the phone app, call `*#1234#` and note the value for line `AP:`  
 You can now clone this repo, copy toolsfv.img, abl.elf in the same folder and run `python3 prepare-unlock.py abl.elf toolsfv.img -b AP` (replace AP with the real value like S936BXXUCDZIF)  
 
 You this is an example of what the program can write :  
@@ -54,7 +54,8 @@ Don't forget before the reboot to run
 resetprop ro.boot.other.locked 0
 resetprop ro.oem_unlock_supported 1
 ```
-And enable OEM Unlock in settings (the option will appear after the resetprop)
+And enable OEM Unlock in settings (the option will appear after the resetprop)  
+Now, you can shutdown the phone, press volume +/- and connect a cable to go in the download mode and oem unlock your phone !  
 ## Important
 this scripte was created with AI
 
